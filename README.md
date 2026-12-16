@@ -31,6 +31,8 @@
 
 </div>
 
+🇷🇺 [Русская версия](ru/README.md)
+
 ---
 
 Everything you need to prepare for **every Claude certification and badge**, in one place and in plain English: what each one is, who can take it, what's on the exam, a week-by-week study plan, practice questions, and an **Ask Claude** button that turns Claude into your tutor.
