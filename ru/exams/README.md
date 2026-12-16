@@ -8,7 +8,7 @@
 
 | | Экзамен | Для кого | Практических вопросов |
 |---|---|---|---|
-| <a href="../../exams/associate-foundations.md"><img src="../../assets/img/image1.png" width="110"></a> | **[Claude Certified Associate - Foundations](../../exams/associate-foundations.md)**<br>`CCAO-F` | Для бизнес-пользователей: уверенная и безопасная работа с Claude. Без программирования. | 30 |
+| <a href="associate-foundations.md"><img src="../../assets/img/image1.png" width="110"></a> | **[Claude Certified Associate - Foundations](associate-foundations.md)**<br>`CCAO-F` | Для бизнес-пользователей: уверенная и безопасная работа с Claude. Без программирования. | 30 |
 | <a href="developer-foundations.md"><img src="../../assets/img/image2.png" width="110"></a> | **[Claude Certified Developer - Foundations](developer-foundations.md)**<br>`CCDV-F` | Для инженеров, работающих с Claude API, Agent SDK, Claude Code и MCP (протокол подключения внешних инструментов и данных). | 30 |
 | <a href="../../exams/developer-professional.md"><img src="../../assets/img/image3.png" width="110"></a> | **[Claude Certified Developer - Professional](../../exams/developer-professional.md)**<br>`CCDV-P` | Для senior-инженеров и SRE, эксплуатирующих Claude в продакшене. | 28 |
 | <a href="architect-foundations.md"><img src="../../assets/img/image4.png" width="110"></a> | **[Claude Certified Architect - Foundations](architect-foundations.md)**<br>`CCAR-F` | Для архитекторов решений, которые проектируют продакшен-приложения на базе Claude. | 32 |

@@ -42,6 +42,21 @@ CUSTOM_QUIZ_URLS = {
         "Keep score and focus on my weak spots. Please answer in Russian.",
         safe="",
     ),
+    ("ru/exams/associate-foundations.md", 34): "https://claude.ai/new?q="
+    + urllib.parse.quote(
+        "I'm preparing for the Claude Certified Associate - Foundations (CCAO-F) exam. "
+        "Quiz me on all six domains in proportion to their weights: "
+        "Task Definition and Prompting (15%), "
+        "Output Evaluation and Quality Control (20%), "
+        "Capability, Model, and Context Selection (15%), "
+        "Workflow Design and Integration (18%), "
+        "Configuration and Knowledge Management (15%), "
+        "Responsible Use, Data Protection, and Governance (17%). "
+        "Ask one scenario-based multiple-choice question at a time in the style of the real exam, "
+        "wait for my answer, then explain why each option is right or wrong in simple words. "
+        "Keep score and focus on my weak spots. Please answer in Russian.",
+        safe="",
+    ),
 }
 
 errors = []
