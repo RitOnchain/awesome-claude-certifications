@@ -21,7 +21,7 @@ Joining the Claude Partner Network is free for organisations that bring Claude t
 | Claude Architect path | ~9 h | CCAR-F / CCAR-P | Ends with writing a recommendation for a real opportunity (use case, success criteria, platform choice, open risks) |
 | Claude Forward Deployed Engineer path | ~9.5 h, 11 courses | CCDV-F (then CCDV-P) | Outcome: a pilot plan for a customer use case. 4 core courses + 5 build courses + Delivery Methodology + Driving enterprise adoption of Claude. If you finished the Developer path, about 100 minutes remain. |
 | Partner Badge: Claude Code | ~12 h + 10-15 h practice | Credly partner badge | See the [Claude Code partner badge](badges/claude-code-partner-badge.md) page |
-| Certification prep courses | varies per exam | The matching exam | See each exam's Part |
+| Certification prep courses | varies per exam | The matching exam | See each [exam guide](exams/README.md) |
 
 The FDE path is a learning path with course completion certificates. It is not the same thing as the Frontier Deployed Engineer badge of the Frontier Academy (the [Frontier Academy](badges/frontier-academy.md) page), and on X people sometimes mix the two up.
 
