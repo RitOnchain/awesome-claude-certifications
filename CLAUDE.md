@@ -8,4 +8,5 @@
 - Ask Claude buttons link to `https://claude.ai/new?q=<url-encoded prompt>`.
 - Facts come from official Anthropic, Pearson and Credly pages; update the "facts checked" date when you re-verify.
 - `python scripts/check.py` checks internal links, images and question blocks. `python scripts/banner.py` redraws the banners.
+- `ru/` is the Russian translation by @vlaship (same file names as the English pages; `ru/TERMS.md` is its glossary). When an English page changes, update its `ru/` twin or note that it is behind. `python scripts/compare_ru.py` compares the two.
 - Keep the "Unofficial guide" label. Plain English, short sentences, no hype.

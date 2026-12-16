@@ -23,7 +23,7 @@
 | Claude Architect path | ~9 ч | CCAR-F / CCAR-P | Заканчивается подготовкой рекомендации для реальной задачи клиента (вариант использования, критерии успеха, выбор платформы, открытые риски) |
 | Claude Forward Deployed Engineer path | ~9.5 ч, 11 курсов | CCDV-F (затем CCDV-P) | Итог: план пилота для задачи клиента. 4 базовых курса + 5 курсов разработки + Delivery Methodology + Driving enterprise adoption of Claude. Если ты уже прошёл трек Developer, остаётся около 100 минут. |
 | Partner Badge: Claude Code | ~12 ч + 10–15 ч практики | Партнёрский бейдж Credly | См. страницу [Claude Code partner badge](badges/claude-code-partner-badge.md) |
-| Подготовительные курсы к сертификациям | зависит от экзамена | Соответствующий экзамен | См. раздел каждого экзамена |
+| Подготовительные курсы к сертификациям | зависит от экзамена | Соответствующий экзамен | См. [гайд по каждому экзамену](exams/README.md) |
 
 Трек FDE — это учебный трек с сертификатами о прохождении курсов. Это не то же самое, что бейдж Frontier Deployed Engineer от Frontier Academy (страница [Frontier Academy](badges/frontier-academy.md)), хотя в X их иногда путают.
 

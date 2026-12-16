@@ -25,13 +25,13 @@ What people who took the exams reported. **This is candidate experience, not off
 
 ## Exam experiences, condensed
 
-| **Exam** | **What candidates said** | **Sources** |
-|---|---|---|
-| CCAR-F | Harder than expected; long questions where a word or two flips the answer; about half are "keyword hunts" with two plausible options. Candidates used 90-120 minutes even after scoring 90%+ in practice. Punished habits: fixing symptoms downstream instead of root causes, and over-engineering (a single well-tooled agent can beat a multi-agent design). Review the score report for weak objectives. | ,  |
-| CCAO-F | Tougher than expected; several defensible answers, pick the best. Study connectors and their limits (they came up and prep covers them lightly). One candidate scored 884 after module quizzes and a domain-weighted mock in a Claude Project. | |
-| CCDV-F | One domain (Applications & Integration) is about a third of the old exam, so weight study time. Re-explain unclear course paragraphs with Claude. Some passed in days with prior experience. |  |
-| CCAR-P | Several passers rank it easier than CCAR-F despite the "Professional" label. One Pearson session was stopped 8 questions before the end (Sep 2026). |  |
-| CCDV-P | Newest exam; candidates advise taking it early. Few public experience reports yet. | |
+| **Exam** | **What candidates said** |
+|---|---|
+| CCAR-F | Harder than expected; long questions where a word or two flips the answer; about half are "keyword hunts" with two plausible options. Candidates used 90-120 minutes even after scoring 90%+ in practice. Punished habits: fixing symptoms downstream instead of root causes, and over-engineering (a single well-tooled agent can beat a multi-agent design). Review the score report for weak objectives. |
+| CCAO-F | Tougher than expected; several defensible answers, pick the best. Study connectors and their limits (they came up and prep covers them lightly). One candidate scored 884 after module quizzes and a domain-weighted mock in a Claude Project. |
+| CCDV-F | One domain (Applications & Integration) is about a third of the old exam, so weight study time. Re-explain unclear course paragraphs with Claude. Some passed in days with prior experience. |
+| CCAR-P | Several passers rank it easier than CCAR-F despite the "Professional" label. One Pearson session was stopped 8 questions before the end (Sep 2026). |
+| CCDV-P | Newest exam; candidates advise taking it early. Few public experience reports yet. |
 
 *Difficulty ranking reported by Japanese passers: CCAO-F (easiest) \< CCDV-F \< CCAR-P \< CCAR-F (hardest). This is opinion, not official.*
 
