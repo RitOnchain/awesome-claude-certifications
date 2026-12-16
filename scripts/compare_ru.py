@@ -94,7 +94,9 @@ CUSTOM_QUIZ_URLS = {
 
 errors = []
 ru_files = sorted(
-    f for f in (ROOT / "ru").rglob("*.md") if f.relative_to(ROOT).as_posix() != "ru/TERMS.md"
+    f
+    for f in (ROOT / "ru").rglob("*.md")
+    if f.relative_to(ROOT).as_posix() not in ("ru/TERMS.md", "ru/UPSTREAM-ISSUES.md")
 )
 
 for ru_file in ru_files:

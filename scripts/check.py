@@ -10,7 +10,7 @@ def anchors(f):
 
 for f in sorted(ROOT.rglob("*.md")):
     rel = f.relative_to(ROOT)
-    if ".git" in f.parts or ".github" in f.parts or f.name in ("CLAUDE.md", "CONTRIBUTING.md") or rel.as_posix() == "ru/TERMS.md":
+    if ".git" in f.parts or ".github" in f.parts or f.name in ("CLAUDE.md", "CONTRIBUTING.md") or rel.as_posix() in ("ru/TERMS.md", "ru/UPSTREAM-ISSUES.md"):
         continue
     t = f.read_text(encoding="utf-8")
     body = re.sub(r"```.*?```", "", t, flags=re.S)
