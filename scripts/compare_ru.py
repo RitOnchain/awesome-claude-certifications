@@ -25,6 +25,23 @@ CUSTOM_QUIZ_URLS = {
         "Keep score and focus on my weak spots. Please answer in Russian.",
         safe="",
     ),
+    ("ru/exams/developer-foundations.md", 34): "https://claude.ai/new?q="
+    + urllib.parse.quote(
+        "I'm preparing for the Claude Certified Developer - Foundations (CCDV-F) exam. "
+        "Quiz me on all eight domains in proportion to their weights: "
+        "Agents and Workflows (17%), "
+        "Applications and Integration (20%), "
+        "Claude Code (8%), "
+        "Eval, Testing, and Debugging (10%), "
+        "Model Selection and Optimization (12%), "
+        "Prompt and Context Engineering (15%), "
+        "Security and Safety (8%), "
+        "Tools and MCP (10%). "
+        "Ask one scenario-based multiple-choice question at a time in the style of the real exam, "
+        "wait for my answer, then explain why each option is right or wrong in simple words. "
+        "Keep score and focus on my weak spots. Please answer in Russian.",
+        safe="",
+    ),
 }
 
 errors = []

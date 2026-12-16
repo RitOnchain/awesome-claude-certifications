@@ -44,7 +44,7 @@
 <table>
 <tr>
 <td align="center" width="20%"><a href="../exams/associate-foundations.md"><img src="../assets/img/image1.png" width="130"><br><sub><b>Associate<br>Foundations</b></sub></a></td>
-<td align="center" width="20%"><a href="../exams/developer-foundations.md"><img src="../assets/img/image2.png" width="130"><br><sub><b>Developer<br>Foundations</b></sub></a></td>
+<td align="center" width="20%"><a href="exams/developer-foundations.md"><img src="../assets/img/image2.png" width="130"><br><sub><b>Developer<br>Foundations</b></sub></a></td>
 <td align="center" width="20%"><a href="../exams/developer-professional.md"><img src="../assets/img/image3.png" width="130"><br><sub><b>Developer<br>Professional</b></sub></a></td>
 <td align="center" width="20%"><a href="exams/architect-foundations.md"><img src="../assets/img/image4.png" width="130"><br><sub><b>Architect<br>Foundations</b></sub></a></td>
 <td align="center" width="20%"><a href="../exams/architect-professional.md"><img src="../assets/img/image5.png" width="130"><br><sub><b>Architect<br>Professional</b></sub></a></td>
@@ -95,7 +95,7 @@
 | Экзамен | Для кого | Стоимость | Гайд |
 |---|---|---|---|
 | **Associate - Foundations** `CCAO-F` | Бизнес-пользователи, без программирования | \$99 | **[Открыть гайд →](../exams/associate-foundations.md)** · 30 практических вопросов |
-| **Developer - Foundations** `CCDV-F` | Инженеры, работающие с API, Agent SDK, Claude Code, MCP | \$125 | **[Открыть гайд →](../exams/developer-foundations.md)** · 30 практических вопросов |
+| **Developer - Foundations** `CCDV-F` | Инженеры, работающие с API, Agent SDK, Claude Code, MCP | \$125 | **[Открыть гайд →](exams/developer-foundations.md)** · 30 практических вопросов |
 | **Developer - Professional** `CCDV-P` | Senior-инженеры, эксплуатирующие Claude в продакшене | \$175 | **[Открыть гайд →](../exams/developer-professional.md)** · 28 практических вопросов |
 | **Architect - Foundations** `CCAR-F` | Архитекторы решений, создающие продакшен-приложения | \$125 | **[Открыть гайд →](exams/architect-foundations.md)** · 32 практических вопроса |
 | **Architect - Professional** `CCAR-P` | Опытные архитекторы корпоративного уровня | \$175 | **[Открыть гайд →](../exams/architect-professional.md)** · 28 практических вопросов |
