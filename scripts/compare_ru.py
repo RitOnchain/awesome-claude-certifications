@@ -74,6 +74,22 @@ CUSTOM_QUIZ_URLS = {
         "Keep score and focus on my weak spots. Please answer in Russian.",
         safe="",
     ),
+    ("ru/exams/architect-professional.md", 12): "https://claude.ai/new?q="
+    + urllib.parse.quote(
+        "I'm preparing for the Claude Certified Architect - Professional (CCAR-P) exam. "
+        "Quiz me on all seven domains in proportion to their weights: "
+        "Solution Design and Architecture (18%), "
+        "Claude Models, Prompting, and Context Engineering (13%), "
+        "Integration (21%), "
+        "Evaluation, Testing, and Optimization (17%), "
+        "Governance, Safety, and Risk Management (16%), "
+        "Stakeholder Communication and Lifecycle Management (7%), "
+        "Developer Productivity and Operational Enablement (8%). "
+        "Ask one scenario-based multiple-choice question at a time in the style of the real exam, "
+        "wait for my answer, then explain why each option is right or wrong in simple words. "
+        "Keep score and focus on my weak spots. Please answer in Russian.",
+        safe="",
+    ),
 }
 
 errors = []

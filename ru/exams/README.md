@@ -12,7 +12,7 @@
 | <a href="developer-foundations.md"><img src="../../assets/img/image2.png" width="110"></a> | **[Claude Certified Developer - Foundations](developer-foundations.md)**<br>`CCDV-F` | Для инженеров, работающих с Claude API, Agent SDK, Claude Code и MCP (протокол подключения внешних инструментов и данных). | 30 |
 | <a href="developer-professional.md"><img src="../../assets/img/image3.png" width="110"></a> | **[Claude Certified Developer - Professional](developer-professional.md)**<br>`CCDV-P` | Для senior-инженеров и SRE, эксплуатирующих Claude в продакшене. | 28 |
 | <a href="architect-foundations.md"><img src="../../assets/img/image4.png" width="110"></a> | **[Claude Certified Architect - Foundations](architect-foundations.md)**<br>`CCAR-F` | Для архитекторов решений, которые проектируют продакшен-приложения на базе Claude. | 32 |
-| <a href="../../exams/architect-professional.md"><img src="../../assets/img/image5.png" width="110"></a> | **[Claude Certified Architect - Professional](../../exams/architect-professional.md)**<br>`CCAR-P` | Для опытных архитекторов, работающих на корпоративном масштабе. | 28 |
+| <a href="architect-professional.md"><img src="../../assets/img/image5.png" width="110"></a> | **[Claude Certified Architect - Professional](architect-professional.md)**<br>`CCAR-P` | Для опытных архитекторов, работающих на корпоративном масштабе. | 28 |
 
 Для всех пяти экзаменов: 120 минут, проходной балл 720 из 1 000, сдача через Pearson онлайн или в экзаменационном центре, срок действия 12 месяцев. **Зарегистрироваться могут только сотрудники компаний из Claude Partner Network.** Прочитай **[правила экзаменов](../exam-rules.md)** один раз перед записью.
 
