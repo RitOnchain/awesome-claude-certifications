@@ -57,6 +57,23 @@ CUSTOM_QUIZ_URLS = {
         "Keep score and focus on my weak spots. Please answer in Russian.",
         safe="",
     ),
+    ("ru/exams/developer-professional.md", 12): "https://claude.ai/new?q="
+    + urllib.parse.quote(
+        "I'm preparing for the Claude Certified Developer - Professional (CCDV-P) exam. "
+        "Quiz me on all eight domains in proportion to their weights: "
+        "Advanced Agent Architecture and Orchestration (17%), "
+        "Production Integration, Reliability, and Knowledge Grounding (20%), "
+        "Observability and Production Monitoring (12%), "
+        "Advanced Debugging and Incident Response (10%), "
+        "Evaluation Engineering and Quality Assurance (12%), "
+        "Cost and Latency Optimization at Scale (8%), "
+        "Runtime Guardrails and Production Security (11%), "
+        "Agent Fleet Operations for Software Delivery (10%). "
+        "Ask one scenario-based multiple-choice question at a time in the style of the real exam, "
+        "wait for my answer, then explain why each option is right or wrong in simple words. "
+        "Keep score and focus on my weak spots. Please answer in Russian.",
+        safe="",
+    ),
 }
 
 errors = []
