@@ -13,7 +13,7 @@
 | **Когда** | **Что сообщалось** |
 |---|---|
 | 2025 (апр–сен) | Бесплатные курсы Anthropic Academy с сертификатами о прохождении (MCP, [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action), [AI Fluency for students](https://academy.claude.com/courses/ai-fluency-for-students) и для преподавателей). |
-| 14 июл 2025 | Студенческие программы Claude Builder Club и Campus Ambassador (10 недель, поощрение \$1,750 на тот момент). |
+| 14 июл 2025 | Студенческие программы Claude Builder Club и Campus Ambassador (10 недель, поощрение \$1 750 на тот момент). |
 | 12–13 мар 2026 | Запуск Claude Certified Architect - Foundations вместе с Claude Partner Network; вирусные посты ошибочно называли экзамен бесплатным для всех (бесплатно было только для первых 5 000 сотрудников партнёров). |
 | 30 июн 2026 | Проведение экзаменов переходит с ProctorFree на Pearson VUE. |
 | 8–9 июл 2026 | Слайд партнёрского вебинара «certification portfolio»: Associate \$99, Developer Foundations \$125, Architect Foundations с \$99 до \$125, Architect Professional \$175; открываются три новых экзамена. |

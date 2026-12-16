@@ -54,7 +54,7 @@ CCDV-F подтверждает, что ты умеешь проектирова
 
 ### 1. Agents and Workflows (17%)
 
-- **Выбор архитектуры и среды выполнения**: рабочий процесс (workflow: предсказуемые шаги, аудируемость, низкая терпимость к ошибкам) против агента (открытая задача, шаги выбирает модель). Декомпозиция «оркестратор + субагенты». Среда выполнения: собственный контур (Agent SDK, твоя инфраструктура) против Claude Managed Agents (хостится Anthropic в песочнице).
+- **Выбор архитектуры и среды выполнения**: рабочий процесс (workflow: предсказуемые шаги, аудируемость, низкая терпимость к ошибкам) против агента (открытая задача, шаги выбирает модель). Декомпозиция «оркестратор + субагенты». Среда выполнения: своя обвязка (self-hosted harness, твоя инфраструктура) против Claude Managed Agents (хостится Anthropic в песочнице).
 
 - **Сборка в Agent SDK и хуки**: определения агентов, собственные циклы и хуки (hooks: код, который гарантированно срабатывает на событие агента), чтобы обязательные действия выполнялись детерминированно (например, всегда логировать, всегда блокировать разрушительный вызов), вместо того чтобы полагаться на модель.
 
@@ -88,13 +88,13 @@ CCDV-F подтверждает, что ты умеешь проектирова
 
 - **Выбор уровня модели и планирование релизов**: компромиссы Opus против Sonnet против Haiku; подготовка к изменениям поведения при выходе новых версий моделей через регрессионные evals; фиксация версий.
 
-- **Диагностика затрат**: поиск главного драйвера стоимости по данным использования; prompt caching (одиночные, многоуровневые, скользящие точки кэширования и выбор места для контрольной точки), пакетная обработка (примерно на 50% дешевле, до 24 ч), бюджеты токенов; количественная оценка экономии.
+- **Диагностика затрат**: поиск главного драйвера стоимости по данным использования; prompt caching (одиночные, многоуровневые, скользящие точки кэширования — cache breakpoints — и выбор места для контрольной точки), пакетная обработка (примерно на 50% дешевле, до 24 ч), бюджеты токенов; количественная оценка экономии.
 
 ### 6. Prompt and Context Engineering (15%)
 
 - **Управление длинным контекстом**: сжатие (compaction), обрезка вывода инструментов, изоляция субагентов, критерии запуска свежей сессии.
 
-- **Доработка промпта**: закрытие пробела, выявленного регрессионными evals, за счёт ясности формулировок, размещения в системном промпте (system prompt) или пользовательском сообщении, zero/one/few-shot-примеров (примеры прямо в промпте), ограничений на вывод, очистки входных данных (sanitisation) — и удержание результата.
+- **Доработка промпта**: закрытие пробела, выявленного регрессионными evals, за счёт ясности формулировок, размещения в системном промпте (system prompt) или пользовательском сообщении, zero/one/multi-shot-примеров (примеры прямо в промпте), ограничений на вывод, очистки входных данных (sanitisation) — и удержание результата.
 
 - **Структурированный вывод и защитный парсинг**: строгие схемы, валидация, безопасные откаты (fallbacks) для свободного текста.
 
@@ -138,7 +138,7 @@ Anthropic рекомендует сначала пройти: [Claude 101](https
 - [ ] **Неделя 4 · [Claude Code 101](https://academy.claude.com/courses/claude-code-101) + [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action) + agent skills + subagents:** Репозиторий с проектным `CLAUDE.md`, `.claude/rules`, одним Skill, одной слэш-командой, одним хуком и запуском `-p` в headless-режиме в CI
 - [ ] **Неделя 5 · Вводный и продвинутый MCP; урок подготовки 3:** Небольшой MCP-сервер (Python) с двумя инструментами и одним ресурсом, используемый из Claude Code и из твоего приложения; stdio и HTTP
 - [ ] **Неделя 6 · Evals + отладка; урок подготовки 4:** Эталонный набор из 30 примеров, оценщик LLM-as-judge, откалиброванный по твоей собственной разметке, регрессионный прогон до/после изменения промпта
-- [ ] **Неделя 7 · Стоимость, кэширование, пакетная обработка, выбор модели, безопасность:** Добавить контрольные точки кэширования и измерить попадания в кэш; перенести ночную задачу в Message Batches; серверный прокси для ключа; тесты на prompt injection
+- [ ] **Неделя 7 · Стоимость, кэширование, пакетная обработка, выбор модели, безопасность:** Добавить точки кэширования (cache breakpoints) и измерить попадания в кэш; перенести ночную задачу в Message Batches; серверный прокси для ключа; тесты на prompt injection
 - [ ] **Неделя 8 · Повторение + практика:** Примеры из гайда + практический набор ниже; перечитать описание каждого навыка и объяснить его вслух; забронировать дату и пройти системный тест
 
 ## Практические вопросы (написаны для этого гайда)
@@ -184,7 +184,7 @@ Anthropic рекомендует сначала пройти: [Claude 101](https
 
 <details><summary><b>Показать ответ</b></summary>
 
-**Ответ: B.** Prompt caching вознаграждает за стабильные префиксы. Если поставить статичный контент в начало и отметить контрольную точку кэша, каждый запрос будет его переиспользовать.
+**Ответ: B.** Prompt caching выгоден, когда начало запроса не меняется. Если поставить статичный контент в начало и отметить точку кэширования (cache breakpoint), каждый запрос будет его переиспользовать.
 
 [![Ask Claude to explain](https://img.shields.io/badge/Ask_Claude_to_explain-d97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20studying%20for%20the%20Claude%20Certified%20Developer%20-%20Foundations%20%28CCDV-F%29%20exam.%20Practice%20question%3A%20Every%20request%20sends%20a%2012%2C000-token%20policy%20document%20and%20a%202%2C000-token%20tool%20list%2C%20followed%20by%20a%20short%20user%20question.%20Which%20change%20most%20reduces%20cost%20and%20time-to-first-token%3F%20Options%3A%20A%29%20Put%20the%20user%20question%20first%2C%20then%20the%20policy.%20B%29%20Keep%20static%20content%20%28tools%2C%20system%20prompt%2C%20policy%29%20first%20and%20place%20a%20cache%20breakpoint%20after%20it.%20C%29%20Summarise%20the%20policy%20into%20200%20tokens.%20D%29%20Send%20the%20policy%20only%20every%20other%20request.%20The%20answer%20key%20says%20B.%20Explain%20step%20by%20step%20why%20that%20is%20the%20best%20answer%20and%20why%20each%20other%20option%20is%20wrong%2C%20in%20simple%20words.%20Then%20give%20me%20one%20similar%20question%20to%20try.%20Please%20answer%20in%20Russian.)
 
@@ -200,7 +200,7 @@ Anthropic рекомендует сначала пройти: [Claude 101](https
 
 <details><summary><b>Показать ответ</b></summary>
 
-**Ответ: B.** Ключи никогда не должны поставляться в клиентском приложении. Проксирование через свой бэкенд с ключами уровня workspace и их ротация — задокументированная практика; admin-ключи только расширяют зону риска.
+**Ответ: B.** Ключи никогда не должны поставляться в клиентском приложении. Проксирование через свой бэкенд с ключами с ограниченной областью действия и их ротация — задокументированная практика; admin-ключи только расширяют зону риска.
 
 [![Ask Claude to explain](https://img.shields.io/badge/Ask_Claude_to_explain-d97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20studying%20for%20the%20Claude%20Certified%20Developer%20-%20Foundations%20%28CCDV-F%29%20exam.%20Practice%20question%3A%20A%20mobile%20app%20calls%20the%20Claude%20API%20directly%20with%20the%20API%20key%20compiled%20into%20the%20app.%20What%20is%20the%20correct%20fix%3F%20Options%3A%20A%29%20Obfuscate%20the%20key%20in%20the%20binary.%20B%29%20Route%20requests%20through%20your%20backend%2C%20which%20holds%20a%20workspace-scoped%20key%20server-side%2C%20authenticates%20users%20and%20rate-limits%20them%3B%20rotate%20the%20exposed%20key.%20C%29%20Use%20an%20admin%20key%20instead.%20D%29%20Ask%20users%20not%20to%20inspect%20the%20app.%20The%20answer%20key%20says%20B.%20Explain%20step%20by%20step%20why%20that%20is%20the%20best%20answer%20and%20why%20each%20other%20option%20is%20wrong%2C%20in%20simple%20words.%20Then%20give%20me%20one%20similar%20question%20to%20try.%20Please%20answer%20in%20Russian.)
 
@@ -361,7 +361,7 @@ Anthropic рекомендует сначала пройти: [Claude 101](https
 
 <details><summary><b>Показать ответ</b></summary>
 
-**Ответ: B.** Managed Agents хостятся у Anthropic в песочнице; собственный контур (self-hosted harness) работает на твоей инфраструктуре.
+**Ответ: B.** Managed Agents хостятся у Anthropic в песочнице; своя обвязка (self-hosted harness) работает на твоей инфраструктуре.
 
 [![Ask Claude to explain](https://img.shields.io/badge/Ask_Claude_to_explain-d97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20studying%20for%20the%20Claude%20Certified%20Developer%20-%20Foundations%20%28CCDV-F%29%20exam.%20Practice%20question%3A%20A%20team%20wants%20agents%20that%20run%20in%20an%20Anthropic-hosted%20sandbox%20without%20managing%20infrastructure.%20Which%20runtime%20fits%3F%20Options%3A%20A%29%20A%20cron%20job.%20B%29%20Claude%20Managed%20Agents.%20C%29%20A%20browser%20extension.%20D%29%20A%20self-hosted%20harness%20with%20the%20Agent%20SDK.%20The%20answer%20key%20says%20B.%20Explain%20step%20by%20step%20why%20that%20is%20the%20best%20answer%20and%20why%20each%20other%20option%20is%20wrong%2C%20in%20simple%20words.%20Then%20give%20me%20one%20similar%20question%20to%20try.%20Please%20answer%20in%20Russian.)
 
@@ -526,7 +526,7 @@ Anthropic рекомендует сначала пройти: [Claude 101](https
 
 <details><summary><b>Показать ответ</b></summary>
 
-**Ответ: A.** Простые высоконагруженные задачи подходят для самой младшей модели, которая проходит твои evals.
+**Ответ: A.** Для простых массовых задач бери самую младшую модель, которая проходит твои evals.
 
 [![Ask Claude to explain](https://img.shields.io/badge/Ask_Claude_to_explain-d97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20studying%20for%20the%20Claude%20Certified%20Developer%20-%20Foundations%20%28CCDV-F%29%20exam.%20Practice%20question%3A%20A%20simple%20routing%20step%20picks%20one%20of%20five%20categories%20for%20each%20message%20at%20high%20volume.%20Which%20tier%20is%20the%20sensible%20default%3F%20Options%3A%20A%29%20A%20fast%2C%20low-cost%20tier%2C%20checked%20with%20an%20eval.%20B%29%20The%20most%20capable%20tier%20at%20high%20effort.%20C%29%20Whatever%20is%20newest.%20D%29%20No%20model%3B%20guess.%20The%20answer%20key%20says%20A.%20Explain%20step%20by%20step%20why%20that%20is%20the%20best%20answer%20and%20why%20each%20other%20option%20is%20wrong%2C%20in%20simple%20words.%20Then%20give%20me%20one%20similar%20question%20to%20try.%20Please%20answer%20in%20Russian.)
 
