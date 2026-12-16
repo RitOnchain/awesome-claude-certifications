@@ -14,28 +14,28 @@
 
 <sub>Официальные материалы для Architect - Professional.</sub>
 
-## Коротко об экзамене
+## Коротко о главном
 
 | **Код экзамена** | CCAR-P |
 |---|---|
 | **Уровень** | Professional (Credly: Intermediate) |
-| **Вопросы** | 70 (60 оцениваемых) с 7 декабря 2026 года; 63 в руководстве по 6 декабря 2026 года |
+| **Вопросов** | 70 (60 оцениваемых) с 7 декабря 2026 года; 63 в гайде по 6 декабря 2026 года |
 | **Формат вопросов** | Сценарные вопросы с выбором вариантов ответа |
 | **Время** | 120 минут |
 | **Проходной балл** | 720 / 1 000 |
 | **Стоимость** | \$175 USD |
 | **Требования** | Нет. Рекомендуется Architect - Foundations; знание его программы подразумевается. Рекомендуемый опыт: от 3 лет в архитектуре систем или платформенной инженерии, от 6 месяцев опыта с LLM в продакшене, опыт полного цикла внедрения. |
 | **Срок действия** | 12 месяцев |
-| **Уровень партнёра** | Засчитывается при получении партнёрского уровня |
-| **Руководство к экзамену (текущее)** | [v1.1, действует с 7 дек. 2026 (PDF)](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf) |
-| **Руководство к экзамену (предыдущее)** | [по 6 дек. 2026 (PDF)](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946331/Claude_Certified_Architect_-_Professional_Exam_Guide.pdf) |
-| **Бесплатная подготовка** | [Architect - Professional Prep Course](https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional) (5 уроков, ~12,2 ч) |
+| **Уровень партнёрства** | Засчитывается при получении партнёрского уровня |
+| **Гайд экзамена (текущий)** | [v1.1, действует с 7 дек. 2026 (PDF)](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf) |
+| **Гайд экзамена (предыдущий)** | [по 6 дек. 2026 (PDF)](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946331/Claude_Certified_Architect_-_Professional_Exam_Guide.pdf) |
+| **Бесплатная подготовка** | [Architect - Professional Prep Course](https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional) (5 уроков, ~12.2 ч) |
 
 ## Для кого этот экзамен
 
 Для solution-архитекторов, AI/ML-инженеров и техлидов уровня middle и senior, которые проектируют, интегрируют и контролируют продакшен-системы на базе Claude в масштабе крупной компании, а также защищают архитектурные решения перед службой безопасности, юристами и руководством в таких отраслях, как финансы, здравоохранение, ритейл, образование и госсектор. Экзамен не подходит для начинающих разработчиков и чисто нетехнических специалистов.
 
-## Структура экзамена (Blueprint) и изменения от 7 декабря 2026 года
+## Структура экзамена (blueprint) и изменения от 7 декабря 2026 года
 
 | **\#** | **Домен** | **По 6 дек.** | **С 7 дек.** | **Примерно вопросов сейчас** |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@
 
 Доля тем про стейкхолдеров сократилась вдвое, а интеграция и управление выросли. Среди новых заявленных навыков: выбор среды развёртывания и среды выполнения агента (Anthropic API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry; цикл на Messages API против самостоятельного хостинга Agent SDK / headless Claude Code против Claude Managed Agents), поверхность атак через инъекции в промпт и меры защиты, проектирование LLM-судей и их смещения, миграция версий моделей, контроль надёжности в продакшене и ответственность за сгенерированный ИИ код. Названия конкретных нормативов (GDPR, HIPAA, FedRAMP) больше не упоминаются в списке целей, но требования к комплаенсу остались.
 
-## Конспект по доменам (текущее руководство)
+## Конспект по доменам (текущий гайд)
 
 ### 1. Solution Design and Architecture (18%)
 
@@ -63,7 +63,7 @@
 
 - Выбор варианта с лучшим бизнес-результатом в рамках потолка по стоимости или SLA.
 
-- Выбор среды развёртывания и среды выполнения агента с учётом требований к локализации данных, комплаенсу, доступности моделей и прав собственности, а также формулировка компромиссов (задержка, возможности, хостинг, состояние сессии, песочница, хранение данных).
+- Выбор среды развёртывания и среды выполнения агента с учётом требований к локализации данных, комплаенсу, доступности моделей и распределению ответственности (ownership), а также формулировка компромиссов (задержка, возможности, хостинг, состояние сессии, песочница, хранение данных).
 
 ### 2. Claude Models, Prompting, and Context Engineering (13%)
 
@@ -99,7 +99,7 @@
 
 ### 4. Evaluation, Testing, and Optimization (17%)
 
-- Поиск недостающего измерения метрик (точность, опора на источники, задержка, стоимость, безопасность, защищённость) после сбоя в продакшене.
+- Поиск недостающего измерения метрик (точность, опора на источники, задержка, стоимость, безопасность поведения (safety), защищённость (security)) после сбоя в продакшене.
 
 - Формирование evals (проверки качества ответов модели на наборе тестов) на основе бизнес-процесса и принимаемого решения (смена модели, изменение промпта, критерий релиза).
 
@@ -145,7 +145,7 @@
 
 ## Официальная бесплатная подготовка: Architect - Professional Prep Course
 
-Сначала рекомендуется пройти: [Claude 101](https://academy.claude.com/courses/claude-101), [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action), [AI Fluency: Framework & Foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations), [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api), [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol), [AI Capabilities and Limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations). [Подготовительный курс](https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional)
+Сначала рекомендуется пройти: [Claude 101](https://academy.claude.com/courses/claude-101), [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action), [AI Fluency: Framework & Foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations), [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api), [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol), [AI capabilities and limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations). [Подготовительный курс](https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional)
 
 | **\#** | **Урок** | **Длительность** |
 |---|---|---|
@@ -155,7 +155,7 @@
 | 4 | Stakeholder Engagement, Lifecycle & GTM | 178 мин |
 | 5 | Team Enablement & Operational Productivity | 45 мин |
 
-Руководство также просит тренироваться в проверке артефактов, созданных другими людьми (архитектурных схем, конфигов, логов, трассировок, результатов evals, кода), поскольку сценарии на экзамене содержат такие материалы. Более широкий трек «Claude Architect path» (около 9 часов) завершается написанием рекомендации для реального проекта: сценарий использования, критерии успеха, выбор платформы и развёртывания с обоснованием и открытые риски для проверки службой безопасности.
+Гайд также просит тренироваться в проверке артефактов, созданных другими людьми (архитектурных схем, конфигов, логов, трассировок, результатов evals, кода), поскольку сценарии на экзамене содержат такие материалы. Более широкий трек «Claude Architect path» (около 9 часов) завершается написанием рекомендации для реального проекта: сценарий использования, критерии успеха, выбор платформы и развёртывания с обоснованием и открытые риски для проверки службой безопасности.
 
 ## План с нуля до экзамена (8 недель)
 
@@ -163,12 +163,12 @@
 - [ ] **Неделя 2 · Среды развёртывания и выполнения; локализация данных; паритет возможностей между Anthropic API, Bedrock, Vertex AI, Foundry; Managed Agents.:** Матрица решений для трёх профилей клиентов (регулируемый банк, стартап, госсектор)
 - [ ] **Неделя 3 · Интеграция: минимальные права, аутентификация, MCP против API против A2A, контроль надёжности. Урок подготовки 2.:** Обзор угроз и надёжности для учебного агента
 - [ ] **Неделя 4 · Архитектуры поиска и контекстуальный поиск; постепенное раскрытие инструментов.:** Проектный документ по поиску с резервными схемами
-- [ ] **Неделя 5 · Evals: метрики, бизнес-метрики оценки, смещения LLM-судей, дизайн экспериментов, миграция моделей.:** План оценки, который служит воротами для обновления модели
+- [ ] **Неделя 5 · Evals: метрики, evals на основе бизнес-процесса, смещения LLM-судей, дизайн экспериментов, миграция моделей.:** План оценки, который служит воротами для обновления модели
 - [ ] **Неделя 6 · Управление и безопасность. Урок подготовки 3.:** Схема размещения защитных барьеров + этапы согласования с человеком (HITL) + карта мер комплаенса
 - [ ] **Неделя 7 · Стейкхолдеры, ADR, передача в эксплуатацию, внедрение Claude Code. Уроки подготовки 4–5.:** Один ADR и один регламент передачи; план упаковки плагина с управляемыми настройками
-- [ ] **Неделя 8 · Практика и повторение:** Примеры из руководства + тренировочный набор ниже; записаться и пройти проверку системы
+- [ ] **Неделя 8 · Практика и повторение:** Примеры из гайда + практический набор ниже; записаться и пройти проверку системы
 
-## Тренировочные вопросы (написаны специально для этого гайда)
+## Практические вопросы (написаны для этого гайда)
 
 **Q1.** `Domain 1` A European bank requires that prompts and outputs stay in the EU and wants to use its existing cloud contracts. It needs Claude agents with sandboxed code execution. What should drive the architecture decision first?
 
@@ -291,7 +291,7 @@
 
 <details><summary><b>Показать ответ</b></summary>
 
-**Ответ: B.** Автономным запускам без человека нужны детерминированные защитные барьеры и проверка человеком перед слиянием кода; отключение проверок прав убирает защиту.
+**Ответ: B.** Автономным запускам без человека нужны детерминированные защитные барьеры и человек, который отвечает за слитый код; отключение проверок прав убирает защиту.
 
 [![Ask Claude to explain](https://img.shields.io/badge/Ask_Claude_to_explain-d97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20studying%20for%20the%20Claude%20Certified%20Architect%20-%20Professional%20%28CCAR-P%29%20exam.%20Practice%20question%3A%20A%20team%20wants%20Claude%20Code%20to%20run%20unattended%20nightly%20refactors%20in%20CI.%20Which%20configuration%20is%20most%20appropriate%3F%20Options%3A%20A%29%20bypassPermissions%20everywhere%20for%20speed.%20B%29%20Headless%20mode%20with%20scoped%20permissions%20%28e.g.%20allow%20edits%20but%20deny%20destructive%20shell%20commands%29%2C%20hooks%20enforcing%20tests%20and%20blocking%20forbidden%20paths%2C%20and%20human%20review%20before%20merge.%20C%29%20Run%20it%20on%20a%20developer%20laptop.%20D%29%20Interactive%20mode%20with%20someone%20watching.%20The%20answer%20key%20says%20B.%20Explain%20step%20by%20step%20why%20that%20is%20the%20best%20answer%20and%20why%20each%20other%20option%20is%20wrong%2C%20in%20simple%20words.%20Then%20give%20me%20one%20similar%20question%20to%20try.%20Please%20answer%20in%20Russian.)
 
@@ -304,7 +304,7 @@
 
 
 
-## Больше тренировочных вопросов (набор 2)
+## Дополнительные практические вопросы (набор 2)
 
 20 дополнительных вопросов, написанных для этого репозитория по открытым целям экзамена. Тот же формат, новые сценарии.
 
@@ -615,4 +615,4 @@
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-certifications?style=for-the-badge&logo=github&label=Star&color=d97757)](https://github.com/RitOnchain/awesome-claude-certifications)
 
-<sub>Автор: [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Факты проверены 2026-12-15 · **Неофициальный гайд**, не связан с Anthropic и не одобрен ею · Тренировочные вопросы оригинальные, не с реального экзамена · [Сообщить об ошибке](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>
+<sub>Автор: [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Факты проверены 2026-12-15 · **Неофициальный гайд**, не связан с Anthropic и не одобрен ею · Практические вопросы оригинальные, не из реального экзамена · [Сообщить об ошибке](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>
