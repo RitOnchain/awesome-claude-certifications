@@ -1,6 +1,6 @@
 <sub>Неофициальный русский перевод гайда [@RitOnchain](https://x.com/RitOnchain) из репозитория [awesome-claude-certifications](https://github.com/RitOnchain/awesome-claude-certifications) (коммит `e4dae76`, дата перевода: 2026-12-15). Текст распространяется по лицензии [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Гайд не связан с Anthropic и не одобрен ею.</sub>
 
-**[🏠 Главная](README.md)** · **[🧭 Начало](start-here.md)** · **[📝 Экзамены](../exams/README.md)** · **[🏅 Бейджи](../badges/README.md)** · **[🎓 Бесплатные курсы](../free-courses.md)** · **[📋 Правила экзаменов](exam-rules.md)** · **[💬 Советы](../community-tips.md)**
+**[🏠 Главная](README.md)** · **[🧭 Начало](start-here.md)** · **[📝 Экзамены](exams/README.md)** · **[🏅 Бейджи](badges/README.md)** · **[🎓 Бесплатные курсы](free-courses.md)** · **[📋 Правила экзаменов](exam-rules.md)** · **[💬 Советы](community-tips.md)**
 
 # 🧭 Начало: все сертификации и бейджи Claude одним взглядом
 
@@ -129,7 +129,7 @@ Architect - Foundations против Architect - Professional: это отдел
 
 ---
 
-**[🏠 Главная](README.md)** · **[🧭 Начало](start-here.md)** · **[📝 Экзамены](../exams/README.md)** · **[🏅 Бейджи](../badges/README.md)** · **[🎓 Бесплатные курсы](../free-courses.md)** · **[📋 Правила экзаменов](exam-rules.md)** · **[💬 Советы](../community-tips.md)**
+**[🏠 Главная](README.md)** · **[🧭 Начало](start-here.md)** · **[📝 Экзамены](exams/README.md)** · **[🏅 Бейджи](badges/README.md)** · **[🎓 Бесплатные курсы](free-courses.md)** · **[📋 Правила экзаменов](exam-rules.md)** · **[💬 Советы](community-tips.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-certifications?style=for-the-badge&logo=github&label=Star&color=d97757)](https://github.com/RitOnchain/awesome-claude-certifications)
 

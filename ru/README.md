@@ -11,23 +11,23 @@
 
 <br/>
 
-[![Exams](https://img.shields.io/badge/exams-5-d97757?style=flat-square)](../exams/README.md)
-[![Badges](https://img.shields.io/badge/badges-10-d97757?style=flat-square)](../badges/README.md)
-[![Free courses](https://img.shields.io/badge/free_courses-30-1f7a5a?style=flat-square)](../free-courses.md)
-[![Practice questions](https://img.shields.io/badge/practice_questions-151-d97757?style=flat-square)](../exams/README.md)
+[![Exams](https://img.shields.io/badge/exams-5-d97757?style=flat-square)](exams/README.md)
+[![Badges](https://img.shields.io/badge/badges-10-d97757?style=flat-square)](badges/README.md)
+[![Free courses](https://img.shields.io/badge/free_courses-30-1f7a5a?style=flat-square)](free-courses.md)
+[![Practice questions](https://img.shields.io/badge/practice_questions-151-d97757?style=flat-square)](exams/README.md)
 [![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-claude-certifications?style=flat-square&logo=github&color=d97757)](https://github.com/RitOnchain/awesome-claude-certifications/stargazers)
-[![Checked](https://img.shields.io/badge/facts_checked-2026--12--15-1f7a5a?style=flat-square)](../official-links.md)
+[![Checked](https://img.shields.io/badge/facts_checked-2026--12--15-1f7a5a?style=flat-square)](official-links.md)
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain)
 [![Learn the maths](https://img.shields.io/badge/Learn_the_maths-hft.md-1f7a5a?style=for-the-badge)](https://hft.md)
 [![Claude Code tools](https://img.shields.io/badge/Claude_Code_tools-quants.md-2b4c7e?style=for-the-badge)](https://quants.md)
 
 **[🧭 Начало](start-here.md)** &nbsp;·&nbsp;
-**[📝 Экзамены](../exams/README.md)** &nbsp;·&nbsp;
-**[🏅 Бейджи](../badges/README.md)** &nbsp;·&nbsp;
-**[🎓 Бесплатные курсы](../free-courses.md)** &nbsp;·&nbsp;
+**[📝 Экзамены](exams/README.md)** &nbsp;·&nbsp;
+**[🏅 Бейджи](badges/README.md)** &nbsp;·&nbsp;
+**[🎓 Бесплатные курсы](free-courses.md)** &nbsp;·&nbsp;
 **[📋 Правила экзаменов](exam-rules.md)** &nbsp;·&nbsp;
-**[💬 Советы](../community-tips.md)**
+**[💬 Советы](community-tips.md)**
 
 <sub>⭐ Если гайд помог сдать экзамен, поставь звезду репозиторию, чтобы его нашли другие, и подпишись на <a href="https://x.com/RitOnchain">@RitOnchain</a> — там почти каждый день выходят новые ИИ-инструменты.</sub><br/><br/><a href="https://quants.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/sponsors/quants-explore-dark.png"><img alt="AI Trader Library, при поддержке quants.md. Открыть" src="../assets/sponsors/quants-explore-light.png" width="100%"></picture></a>
 
@@ -50,22 +50,22 @@
 <td align="center" width="20%"><a href="../exams/architect-professional.md"><img src="../assets/img/image5.png" width="130"><br><sub><b>Architect<br>Professional</b></sub></a></td>
 </tr>
 <tr>
-<td align="center" width="20%"><a href="../badges/claude-code-partner-badge.md"><img src="../assets/img/image6.png" width="130"><br><sub><b>Partner Badge:<br>Claude Code</b></sub></a></td>
-<td align="center" width="20%"><a href="../badges/frontier-academy.md"><img src="../assets/img/image7.png" width="130"><br><sub><b>Frontier Deployed<br>Resident</b></sub></a></td>
-<td align="center" width="20%"><a href="../badges/frontier-academy.md"><img src="../assets/img/image8.png" width="130"><br><sub><b>Frontier Deployed<br>Engineer</b></sub></a></td>
-<td align="center" width="20%"><a href="../badges/enterprise-champion-ambassador.md"><img src="../assets/img/image9.png" width="130"><br><sub><b>Enterprise<br>Champion</b></sub></a></td>
-<td align="center" width="20%"><a href="../badges/enterprise-champion-ambassador.md"><img src="../assets/img/image10.png" width="130"><br><sub><b>Enterprise<br>Ambassador</b></sub></a></td>
+<td align="center" width="20%"><a href="badges/claude-code-partner-badge.md"><img src="../assets/img/image6.png" width="130"><br><sub><b>Partner Badge:<br>Claude Code</b></sub></a></td>
+<td align="center" width="20%"><a href="badges/frontier-academy.md"><img src="../assets/img/image7.png" width="130"><br><sub><b>Frontier Deployed<br>Resident</b></sub></a></td>
+<td align="center" width="20%"><a href="badges/frontier-academy.md"><img src="../assets/img/image8.png" width="130"><br><sub><b>Frontier Deployed<br>Engineer</b></sub></a></td>
+<td align="center" width="20%"><a href="badges/enterprise-champion-ambassador.md"><img src="../assets/img/image9.png" width="130"><br><sub><b>Enterprise<br>Champion</b></sub></a></td>
+<td align="center" width="20%"><a href="badges/enterprise-champion-ambassador.md"><img src="../assets/img/image10.png" width="130"><br><sub><b>Enterprise<br>Ambassador</b></sub></a></td>
 </tr>
 </table>
 
-Кроме того, есть **[30 бесплатных курсов Claude Academy](../free-courses.md)** с бейджами о прохождении курса, которые доступны всем.
+Кроме того, есть **[30 бесплатных курсов Claude Academy](free-courses.md)** с бейджами о прохождении курса, которые доступны всем.
 
 ## ⚡ Коротко за 60 секунд
 
 | | |
 |---|---|
 | **Кто может сдать 5 экзаменов?** | Только сотрудники компаний из **Claude Partner Network** (с корпоративной почты). Членство для компаний бесплатное. |
-| **Твоя компания не партнёр?** | Пройди **[бесплатные курсы Claude Academy](../free-courses.md)**. Они открыты всем, а бейджи не имеют срока действия. |
+| **Твоя компания не партнёр?** | Пройди **[бесплатные курсы Claude Academy](free-courses.md)**. Они открыты всем, а бейджи не имеют срока действия. |
 | **Формат** | 120 минут, сценарные вопросы с выбором ответа, без вспомогательных материалов (closed book), онлайн (OnVUE) или в экзаменационном центре Pearson |
 | **Проходной балл** | 720 по шкале 100–1 000 для всех пяти экзаменов |
 | **Стоимость** | \$99 (Associate) · \$125 (Developer и Architect Foundations) · \$175 (оба Professional) |
@@ -119,14 +119,14 @@
 | Страница | Содержание |
 |---|---|
 | **[Начало](start-here.md)** | Сравнение всех сертификаций и бейджей, четыре группы, хронология за 2026 год |
-| **[Экзамены](../exams/README.md)** | Все пять гайдов к экзаменам |
+| **[Экзамены](exams/README.md)** | Все пять гайдов к экзаменам |
 | **[Правила экзаменов](exam-rules.md)** | Допуск, пошаговая регистрация, цены и скидки, день экзамена, результаты, пересдачи, продление, контакты |
-| **[Бейджи](../badges/README.md)** | Partner Badge: Claude Code, Frontier Academy, Enterprise Champion и Ambassador |
-| **[Бесплатные курсы](../free-courses.md)** | Все 30 курсов Claude Academy с описанием и четырьмя треками бейджей |
-| **[Другие программы](../programs.md)** | Partner Network, ролевые треки, программы для кампусов, Community Ambassadors и то, что *не является* сертификацией Claude |
-| **[Советы кандидатов](../community-tips.md)** | Опыт сдачи, самые частые советы по подготовке, проблемы и как их избежать |
-| **[Мифы и мошенники](../myths-and-scams.md)** | Сливы вопросов, фейковые сертификаты и вирусные байки, которым не стоит верить |
-| **[Глоссарий](../glossary.md)** · **[Официальные ссылки](../official-links.md)** | Термины, ссылки для регистрации и журнал проверки фактов |
+| **[Бейджи](badges/README.md)** | Partner Badge: Claude Code, Frontier Academy, Enterprise Champion и Ambassador |
+| **[Бесплатные курсы](free-courses.md)** | Все 30 курсов Claude Academy с описанием и четырьмя треками бейджей |
+| **[Другие программы](programs.md)** | Partner Network, ролевые треки, программы для кампусов, Community Ambassadors и то, что *не является* сертификацией Claude |
+| **[Советы кандидатов](community-tips.md)** | Опыт сдачи, самые частые советы по подготовке, проблемы и как их избежать |
+| **[Мифы и мошенники](myths-and-scams.md)** | Сливы вопросов, фейковые сертификаты и вирусные байки, которым не стоит верить |
+| **[Глоссарий](glossary.md)** · **[Официальные ссылки](official-links.md)** | Термины, ссылки для регистрации и журнал проверки фактов |
 
 ## 🌐 Другие проекты @RitOnchain
 
@@ -148,7 +148,7 @@
 
 ---
 
-**[🏠 Главная](README.md)** · **[🧭 Начало](start-here.md)** · **[📝 Экзамены](../exams/README.md)** · **[🏅 Бейджи](../badges/README.md)** · **[🎓 Бесплатные курсы](../free-courses.md)** · **[📋 Правила экзаменов](exam-rules.md)** · **[💬 Советы](../community-tips.md)**
+**[🏠 Главная](README.md)** · **[🧭 Начало](start-here.md)** · **[📝 Экзамены](exams/README.md)** · **[🏅 Бейджи](badges/README.md)** · **[🎓 Бесплатные курсы](free-courses.md)** · **[📋 Правила экзаменов](exam-rules.md)** · **[💬 Советы](community-tips.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-certifications?style=for-the-badge&logo=github&label=Star&color=d97757)](https://github.com/RitOnchain/awesome-claude-certifications)
 
