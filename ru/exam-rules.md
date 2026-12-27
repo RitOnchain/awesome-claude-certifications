@@ -71,11 +71,11 @@
 | CCAO-F (с 7 дек 2026) | 70 | 60 | 120 мин | ~1.7 | Сценарные вопросы с выбором ответа |
 | CCDV-F (с 7 дек 2026) | 70 | 60 | 120 мин | ~1.7 | Сценарные вопросы с выбором ответа |
 | CCDV-P | 70 | 60 | 120 мин | ~1.7 | Сценарные вопросы с выбором одного или нескольких ответов |
-| CCAR-F | 60 | 60 (неоцениваемые не заявлены) | 120 мин | 2.0 | 4 сценария выбираются случайно из банка на 6; вопросы с одним и несколькими ответами |
+| CCAR-F | 60 | Отдельно не указано | 120 мин | 2.0 | Вопросы с выбором ответа по 4 случайным сценариям из 6 |
 | CCAR-P (с 7 дек 2026) | 70 | 60 | 120 мин | ~1.7 | Сценарные вопросы с выбором ответа |
 | До 7 дек 2026 (для справки) | CCAO-F 60, CCDV-F 53, CCAR-P 63 | все | 120 мин | 2.0 / 2.3 / 1.9 | Вопросы с выбором одного или нескольких ответов |
 
-В каждом вопросе указано, сколько вариантов нужно выбрать. В FAQ все экзамены описаны как «только сценарные вопросы с выбором ответа», а гайды CCAR-F и CCDV-P прямо допускают вопросы с несколькими правильными ответами. Внимательно читай инструкцию к каждому заданию.
+В FAQ и [декабрьском гайде CCAR-F](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) говорится о вопросах с выбором ответа. Гайд CCDV-P также предусматривает выбор нескольких вариантов. Читайте инструкцию к каждому вопросу.
 
 ## 2.6 День экзамена: онлайн (OnVUE) и экзаменационный центр
 
@@ -134,4 +134,4 @@
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-certifications?style=for-the-badge&logo=github&label=Star&color=d97757)](https://github.com/RitOnchain/awesome-claude-certifications)
 
-<sub>Автор [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Факты проверены 2026-12-15 · **Неофициальный гайд**, не связан с Anthropic и не одобрен ею · Практические вопросы оригинальные, не из реального экзамена · [Сообщить об ошибке](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>
+<sub>Автор [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Факты проверены 2026-12-15 · Формат CCAR-F сверен с гайдом [2026-12-27](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) · **Неофициальный гайд**, не связан с Anthropic и не одобрен ею · Практические вопросы оригинальные, не из реального экзамена · [Сообщить об ошибке](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>

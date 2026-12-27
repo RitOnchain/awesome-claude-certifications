@@ -21,14 +21,14 @@
 | **Уровень** | Foundations |
 | **Вопросов** | 60 |
 | **Структура** | 4 сценария выбираются случайно из банка на 6; каждый сценарий объединяет серию вопросов |
-| **Формат заданий** | Вопросы с выбором одного или нескольких правильных ответов; в каждом вопросе указано, сколько вариантов выбрать |
+| **Формат заданий** | Вопросы с выбором ответа на основе сценариев |
 | **Время** | 120 минут (2.0 мин на вопрос) |
 | **Проходной балл** | 720 / 1 000 |
 | **Стоимость** | \$125 USD (при регистрации до 30 июня 2026 года было \$99) |
 | **Требования** | Нет. Идеальный кандидат: от 6 месяцев опыта работы с Claude API ([Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api)), Agent SDK, Claude Code и MCP (протокол подключения внешних инструментов и данных). |
 | **Срок действия** | 12 месяцев (сертификаты, полученные до 30 июня 2026 года по старому правилу о 6 месяцах, продлены до 12 месяцев) |
 | **Уровень партнёрства** | Засчитывается в требования к уровню партнёрства |
-| **Гайд экзамена** | [v1.1, действует с ноября 2026 (PDF)](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf). Содержание полностью совпадает с v1.0 (июль 2026), кроме вёрстки; изменений от 7 декабря для этого экзамена нет. |
+| **Гайд экзамена** | [v1.2, действует с декабря 2026 (PDF)](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) |
 | **Бесплатная подготовка** | [Подготовительные курсы к CCAR-F](https://anthropic-partners.skilljar.com/page/claude-certified-architect-foundations-prep-courses) (7 курсов в стиле Claude Academy) |
 
 ## Для кого этот экзамен
@@ -101,7 +101,7 @@
 |---|---|
 | 4.1 Чёткие критерии | Конкретные категориальные критерии («отмечай только когда комментарий противоречит коду») работают лучше расплывчатых («будь осторожен», «только при высокой уверенности»). Категории с высоким уровнем ложных срабатываний убивают доверие: временно отключай их, пока чинишь промпт. Задавай уровни серьёзности с примерами кода. |
 | 4.2 Примеры прямо в промпте (few-shot) | Самый действенный способ исправить нестабильный формат или суждения: 2–4 точечных примера, особенно для спорных случаев, показывающих, почему один выбор лучше других. Помогают обобщению и снижают галлюцинации при извлечении данных из разнородных документов. |
-| 4.3 Структурированный вывод через `tool_use` | Tool use с JSON Schema гарантирует синтаксически валидный вывод, но не семантическую корректность (суммы могут не сходиться). `tool_choice` `"any"`, когда доступно несколько схем; принудительный вызов инструмента, когда один должен сработать первым. Делай поля опциональными/nullable, если в источнике их может не быть (предотвращает выдумывание). В `enum` добавляй `"unclear"` и `"other"` + строковое поле для деталей. |
+| 4.3 Структурированный вывод через `tool_use` | При `strict: true` входные данные инструмента соответствуют схеме. Фактические значения сверяй с документом. Если модель поддерживает принудительный вызов, задай `tool_choice.type` равным `any`, чтобы Claude выбрал инструмент, или `tool` с полем `name`, чтобы указать конкретный инструмент. Необязательное поле можно пропустить. Если поле допускает `null`, ключ можно сохранить даже при отсутствии значения. В `enum` добавляй `"unclear"` и `"other"` + строковое поле для деталей. |
 | 4.4 Валидация и циклы повторных попыток | Повторяй запрос (ретрай), добавляя конкретную ошибку валидации (плюс исходный документ и неудачное извлечение). Повторные попытки не помогут, если информации нет в источнике. Добавляй поля вроде `detected_pattern` для анализа обратной связи, а также `calculated_total` рядом с `stated_total` и `conflict_detected` для самопроверки. |
 | 4.5 Пакетная обработка (Batch processing) | Message Batches API: ~50% дешевле, окно выполнения до 24 часов, без гарантии задержки (latency), без многошагового вызова инструментов внутри одного запроса, `custom_id` для сопоставления запросов и ответов. Используй для ночных/еженедельных задач, а не для блокирующих проверок перед мёржем. Повторно отправляй только сбои (по `custom_id`), разбивай слишком большие документы на части, отлаживай промпты на небольшой выборке до большого прогона, рассчитывай график отправки исходя из SLA. |
 | 4.6 Многоэкземплярное и многопроходное ревью | Саморевью в той же сессии неэффективно (модель держится за собственные рассуждения). Используй для ревью независимый экземпляр. Разбивай крупные ревью на пофайловые проходы плюс кросс-файловый проход на интеграцию. Прикрепляй к находкам уровень уверенности для маршрутизации на проверку человеком. |
@@ -289,15 +289,15 @@
 **Q9.** `Scenario 6` Invoices sometimes lack a PO number, and the extractor invents plausible PO numbers to satisfy the schema. Best fix?
 
 - **A.** Add "do not hallucinate" to the prompt.
-- **B.** Make po_number optional/nullable in the tool schema so the model can return null when absent.
+- **B.** Allow po_number to be a string or null. Use null when the invoice has no PO number.
 - **C.** Retry until a PO appears.
 - **D.** Switch to batch processing.
 
 <details><summary><b>Показать ответ</b></summary>
 
-**Ответ: B.** Обязательные поля подталкивают модель выдумывать значения; nullable-поля позволяют честно вернуть отсутствие данных. Повторные попытки не могут восстановить отсутствующую информацию.
+**Ответ: B.** Обязательный ключ `po_number` может иметь значение `null`, если схема это допускает. Попроси модель вернуть `null`, когда номера нет в документе. Повторный запрос не восстановит отсутствующие данные.
 
-[![Ask Claude to explain](https://img.shields.io/badge/Ask_Claude_to_explain-d97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20studying%20for%20the%20Claude%20Certified%20Architect%20-%20Foundations%20%28CCAR-F%29%20exam.%20Practice%20question%3A%20Invoices%20sometimes%20lack%20a%20PO%20number%2C%20and%20the%20extractor%20invents%20plausible%20PO%20numbers%20to%20satisfy%20the%20schema.%20Best%20fix%3F%20Options%3A%20A%29%20Add%20%22do%20not%20hallucinate%22%20to%20the%20prompt.%20B%29%20Make%20po_number%20optional%2Fnullable%20in%20the%20tool%20schema%20so%20the%20model%20can%20return%20null%20when%20absent.%20C%29%20Retry%20until%20a%20PO%20appears.%20D%29%20Switch%20to%20batch%20processing.%20The%20answer%20key%20says%20B.%20Explain%20step%20by%20step%20why%20that%20is%20the%20best%20answer%20and%20why%20each%20other%20option%20is%20wrong%2C%20in%20simple%20words.%20Then%20give%20me%20one%20similar%20question%20to%20try.%20Please%20answer%20in%20Russian.)
+[![Ask Claude to explain](https://img.shields.io/badge/Ask_Claude_to_explain-d97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20studying%20for%20the%20Claude%20Certified%20Architect%20-%20Foundations%20%28CCAR-F%29%20exam.%20Practice%20question%3A%20Invoices%20sometimes%20lack%20a%20PO%20number%2C%20and%20the%20extractor%20invents%20plausible%20PO%20numbers%20to%20satisfy%20the%20schema.%20Best%20fix%3F%20Options%3A%20A%29%20Add%20%22do%20not%20hallucinate%22%20to%20the%20prompt.%20B%29%20Allow%20po_number%20to%20be%20a%20string%20or%20null.%20Use%20null%20when%20the%20invoice%20has%20no%20PO%20number.%20C%29%20Retry%20until%20a%20PO%20appears.%20D%29%20Switch%20to%20batch%20processing.%20The%20answer%20key%20says%20B.%20Explain%20step%20by%20step%20why%20that%20is%20the%20best%20answer%20and%20why%20each%20other%20option%20is%20wrong%2C%20in%20simple%20words.%20Then%20give%20me%20one%20similar%20question%20to%20try.%20Please%20answer%20in%20Russian.)
 
 </details>
 
@@ -633,7 +633,7 @@
 
 <details><summary><b>Показать ответ</b></summary>
 
-**Ответ: A.** Опциональные или nullable-поля предотвращают выдумывание, когда в источнике нет значения.
+**Ответ: A.** Необязательное поле можно пропустить. Если поле допускает `null`, отсутствие значения можно указать явно. Проверь извлечение на двух копиях документа. Удали номер из одной копии и убедись, что только для неё возвращается `null`.
 
 [![Ask Claude to explain](https://img.shields.io/badge/Ask_Claude_to_explain-d97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20studying%20for%20the%20Claude%20Certified%20Architect%20-%20Foundations%20%28CCAR-F%29%20exam.%20Practice%20question%3A%20Some%20invoices%20have%20no%20purchase%20order%20number%2C%20and%20the%20extractor%20invents%20one.%20What%20schema%20change%20helps%3F%20Options%3A%20A%29%20Make%20the%20field%20nullable%20so%20%22not%20present%22%20is%20a%20valid%20answer.%20B%29%20Make%20the%20field%20required.%20C%29%20Remove%20all%20fields.%20D%29%20Add%20a%20longer%20description%20only.%20The%20answer%20key%20says%20A.%20Explain%20step%20by%20step%20why%20that%20is%20the%20best%20answer%20and%20why%20each%20other%20option%20is%20wrong%2C%20in%20simple%20words.%20Then%20give%20me%20one%20similar%20question%20to%20try.%20Please%20answer%20in%20Russian.)
 
@@ -678,4 +678,4 @@
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-certifications?style=for-the-badge&logo=github&label=Star&color=d97757)](https://github.com/RitOnchain/awesome-claude-certifications)
 
-<sub>Автор [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Факты проверены 2026-12-15 · **Неофициальный гайд**, не связан с Anthropic и не одобрен ею · Практические вопросы оригинальные, не из реального экзамена · [Сообщить об ошибке](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>
+<sub>Автор [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Факты проверены 2026-12-15 · Формат CCAR-F сверен с гайдом [2026-12-27](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) · **Неофициальный гайд**, не связан с Anthropic и не одобрен ею · Практические вопросы оригинальные, не из реального экзамена · [Сообщить об ошибке](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>

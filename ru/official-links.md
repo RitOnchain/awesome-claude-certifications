@@ -30,7 +30,7 @@
 | Гайд экзамена CCAO-F (с 7 дек 2026) | [cc.sj-cdn.net](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) |
 | Гайд экзамена CCDV-F (с 7 дек 2026) | [cc.sj-cdn.net](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) |
 | Гайд экзамена CCDV-P v1.0 | [cc.sj-cdn.net](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf) |
-| Гайд экзамена CCAR-F v1.1 | [cc.sj-cdn.net](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf) |
+| Гайд экзамена CCAR-F v1.2, декабрь 2026 | [cc.sj-cdn.net](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) |
 | Гайд экзамена CCAR-P (с 7 дек 2026) | [cc.sj-cdn.net](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf) |
 | Трек Claude FDE (Partner Academy) | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/path/claude-fde) |
 | Страница теста Partner Badge | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-code-delivery-readiness-assessment) |
@@ -40,7 +40,7 @@
 | **Тема** | **Расхождение источников** | **Что использует гайд** |
 |---|---|---|
 | Число вопросов | В гайдах до 7 дек указано 60 (CCAO-F), 53 (CCDV-F), 63 (CCAR-P). В гайдах от 7 дек и FAQ: 70 (60 оцениваемых). | 70 (60 оцениваемых) с 7 дек 2026; CCAR-F 60; CCDV-P 70 (60 оцениваемых) |
-| Формат заданий | В FAQ указан выбор ответа (multiple choice); гайды CCAR-F и CCDV-P также допускают выбор нескольких вариантов (multiple response) | Готовься к обоим; в каждом вопросе указано, сколько вариантов выбрать |
+| Формат заданий | В FAQ и гайде CCAR-F указан выбор ответа. Гайд CCDV-P также предусматривает выбор нескольких вариантов. | Читайте инструкцию к каждому вопросу. |
 | Окно переноса | Гайды экзаменов: 24 часа. FAQ: 48 часов (экзаменационный центр) и 1 час (OnVUE) | Значения из FAQ; в любом случае переноси заранее |
 | Скидка Global Premier | В июльских постах: 100% до 31 авг 2026. В FAQ от 15 дек 2026: 100% до 31 дек 2026 | Значение из FAQ |
 | Название первого бейджа Frontier | Страницы программы: «Claude Resident Engineer». Credly: «Claude Frontier Deployed Resident» | Указаны оба названия |
@@ -57,4 +57,4 @@
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-certifications?style=for-the-badge&logo=github&label=Star&color=d97757)](https://github.com/RitOnchain/awesome-claude-certifications)
 
-<sub>Автор [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Факты проверены 2026-12-15 · **Неофициальный гайд**, не связан с Anthropic и не одобрен ею · Практические вопросы оригинальные, не из реального экзамена · [Сообщить об ошибке](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>
+<sub>Автор [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Факты проверены 2026-12-15 · Формат CCAR-F сверен с гайдом [2026-12-27](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) · **Неофициальный гайд**, не связан с Anthropic и не одобрен ею · Практические вопросы оригинальные, не из реального экзамена · [Сообщить об ошибке](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>

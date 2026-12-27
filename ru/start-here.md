@@ -74,7 +74,7 @@
 
 | **Провайдер** | Pearson (на странице Anthropic указан как «Pearson Professional Assessments, formerly Pearson VUE»). Онлайн через OnVUE или в экзаменационном центре Pearson. Переход с ProctorFree на Pearson состоялся 30 июня 2026 года. |
 |---|---|
-| **Формат вопросов** | Сценарные вопросы с выбором ответа; в каждом вопросе указано, сколько вариантов выбрать. Без вспомогательных материалов (closed book): нельзя использовать заметки, документацию, переводчики или ИИ. |
+| **Формат вопросов** | Вопросы с выбором ответа на основе сценариев. Читайте инструкцию к каждому вопросу. Без вспомогательных материалов (closed book): нельзя использовать заметки, документацию, переводчики или ИИ. |
 | **Время** | 120 минут на любой экзамен. Закладывай около 135 минут общего времени в системе экзамена (seat time), включая проверку документов и опрос. |
 | **Оценка** | Шкалированный балл 100–1 000. Проходной балл = 720 на всех пяти экзаменах. Критериальная оценка (тебя оценивают по фиксированному стандарту, а не сравнивают с другими кандидатами). В отчёте показывается % верных ответов по каждому домену. |
 | **Неоцениваемые вопросы** | С 7 декабря 2026 года в CCAO-F, CCDV-F и CCAR-P по 70 вопросов, из них 10 не оцениваются и не помечены; в CCDV-P также 70 (60 оцениваемых). Относись к каждому вопросу как к оцениваемому. |
@@ -116,6 +116,7 @@ Architect - Foundations против Architect - Professional: это отдел
 | 17–18 ноя 2026 | Опубликованы новые гайды экзаменов (v1.1, действуют с 7 дек) для CCAO-F, CCDV-F, CCAR-P; гайд CCAR-F v1.1 (нояб 2026, содержание не изменилось); добавлена пятая сертификация Developer - Professional (CCDV-P, гайд v1.0). |
 | Начало дек 2026 | Старый публичный сайт курсов anthropic.skilljar.com закрыт и перенаправляет на Claude Academy; историю и сертификаты можно импортировать при совпадении email. Партнёрский сайт не затронут. |
 | 7 дек 2026 | Вступили в силу новые структуры экзаменов (blueprints) для CCAO-F, CCDV-F и CCAR-P: 70 вопросов (60 оцениваемых), новые веса доменов. |
+| Дек 2026 | [Гайд CCAR-F v1.2](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) уточняет формат вопросов и обновляет перечень знаний, навыков и тем экзамена. |
 | 31 дек 2026 | Заканчивается скидка 100% на экзамены для партнёров Global Premier (далее действует стандартная скидка 50%). |
 | Начало 2027 | Ожидаются первые бейджи Claude Frontier Deployed Engineer. |
 
@@ -133,4 +134,4 @@ Architect - Foundations против Architect - Professional: это отдел
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-certifications?style=for-the-badge&logo=github&label=Star&color=d97757)](https://github.com/RitOnchain/awesome-claude-certifications)
 
-<sub>Автор [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Факты проверены 2026-12-15 · **Неофициальный гайд**, не связан с Anthropic и не одобрен ею · Практические вопросы оригинальные, не из реального экзамена · [Сообщить об ошибке](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>
+<sub>Автор [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Факты проверены 2026-12-15 · Формат CCAR-F сверен с гайдом [2026-12-27](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) · **Неофициальный гайд**, не связан с Anthropic и не одобрен ею · Практические вопросы оригинальные, не из реального экзамена · [Сообщить об ошибке](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>
