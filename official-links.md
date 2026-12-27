@@ -28,7 +28,7 @@ Where to register, download exam guides and take courses.
 | CCAO-F exam guide (from 7 Dec 2026) | [cc.sj-cdn.net](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) |
 | CCDV-F exam guide (from 7 Dec 2026) | [cc.sj-cdn.net](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) |
 | CCDV-P exam guide v1.0 | [cc.sj-cdn.net](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf) |
-| CCAR-F exam guide v1.1 | [cc.sj-cdn.net](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf) |
+| CCAR-F exam guide v1.2, December 2026 | [cc.sj-cdn.net](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) |
 | CCAR-P exam guide (from 7 Dec 2026) | [cc.sj-cdn.net](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf) |
 | Claude FDE path (Partner Academy) | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/path/claude-fde) |
 | Partner Badge assessment page | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-code-delivery-readiness-assessment) |
@@ -38,7 +38,7 @@ Where to register, download exam guides and take courses.
 | **Topic** | **Sources disagree** | **This guide uses** |
 |---|---|---|
 | Item counts | Pre-7 Dec guides list 60 (CCAO-F), 53 (CCDV-F), 63 (CCAR-P). Dec 7 guides and FAQ: 70 (60 scored). | 70 (60 scored) from 7 Dec 2026; CCAR-F 60; CCDV-P 70 (60 scored) |
-| Item format | FAQ says multiple choice; CCAR-F and CCDV-P guides also allow multiple response | Expect both; each item states how many to select |
+| Item format | The FAQ and the CCAR-F guide describe multiple choice. The CCDV-P guide also lists multiple response. | Read the instructions for each item. |
 | Rescheduling window | Exam guides: 24 hours. FAQ: 48 hours (test centre) and 1 hour (OnVUE) | FAQ values; reschedule early anyway |
 | Global Premier discount | Posts in July: 100% until 31 Aug 2026. FAQ on 15 Dec 2026: 100% until 31 Dec 2026 | FAQ value |
 | First Frontier badge name | Program pages: "Claude Resident Engineer". Credly: "Claude Frontier Deployed Resident" | Both names given |
@@ -55,4 +55,4 @@ Where to register, download exam guides and take courses.
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-certifications?style=for-the-badge&logo=github&label=Star&color=d97757)](https://github.com/RitOnchain/awesome-claude-certifications)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Facts checked 2026-12-15 · **Unofficial guide**, not affiliated with or endorsed by Anthropic · Practice questions are original, never real exam items · [Report a mistake](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Facts checked 2026-12-15 · CCAR-F format rechecked [2026-12-27](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) · **Unofficial guide**, not affiliated with or endorsed by Anthropic · Practice questions are original, never real exam items · [Report a mistake](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>

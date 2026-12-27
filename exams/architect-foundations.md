@@ -19,14 +19,14 @@
 | **Level** | Foundations |
 | **Items** | 60 |
 | **Structure** | 4 scenarios drawn at random from a bank of 6; each scenario frames a set of questions |
-| **Item format** | Multiple choice and multiple response; each item states how many to select |
+| **Item format** | Scenario-based multiple choice |
 | **Time** | 120 minutes (2.0 min per item) |
 | **Pass mark** | 720 / 1,000 |
 | **Fee** | \$125 USD (it was \$99 for registrations before 30 June 2026) |
 | **Prerequisites** | None. Ideal candidate: 6+ months [building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api), Agent SDK, Claude Code and MCP. |
 | **Validity** | 12 months (certs earned before 30 Jun 2026 under the old 6-month rule were extended to 12 months) |
 | **Partner tier** | Counts toward tier eligibility |
-| **Exam guide** | [v1.1, effective Nov 2026 (PDF)](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf). Content identical to v1.0 (July 2026) apart from layout; no Dec 7 change for this exam. |
+| **Exam guide** | [v1.2, effective December 2026 (PDF)](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) |
 | **Free prep** | [CCAR-F prep courses](https://anthropic-partners.skilljar.com/page/claude-certified-architect-foundations-prep-courses) (7 Claude Academy-style courses) |
 
 ## Who it is for
@@ -99,7 +99,7 @@ Condensed in this guide's own words from the official knowledge and skills lists
 |---|---|
 | 4.1 Explicit criteria | Specific categorical criteria ("flag only when the comment contradicts the code") beat vague ones ("be conservative", "only high confidence"). High false-positive categories destroy trust: temporarily disable them while you fix the prompt. Define severity levels with code examples. |
 | 4.2 Few-shot prompting | The most effective fix for inconsistent format or judgment: 2-4 targeted examples, especially for ambiguous cases, showing why one choice beats alternatives. Helps generalisation and reduces hallucination in extraction from varied documents. |
-| 4.3 Structured output via tool_use | Tool use with a JSON schema guarantees syntactically valid output but not semantic correctness (totals that do not add up). tool_choice "any" when several schemas exist; forced tool when one must run first. Make fields optional/nullable when the source may lack them (prevents fabrication). Use enums with "unclear" and "other" + detail string. |
+| 4.3 Structured output via tool_use | With `strict: true`, tool inputs match the schema. Check the values against the document. On models that support forced tool use, set `tool_choice.type` to `any` to let Claude pick a tool, or `tool` with `name` to require a specific tool. Optional fields can be omitted. Nullable fields can keep the key and use `null` for missing data. Use enums with "unclear" and "other" + detail string. |
 | 4.4 Validation and retry loops | Retry with the specific validation error appended (plus the document and failed extraction). Retries do not help when the information is not in the source. Add fields like detected_pattern for feedback analysis, calculated_total vs stated_total and conflict_detected for self-checks. |
 | 4.5 Batch processing | Message Batches API: ~50% cheaper, up to 24-hour window, no latency guarantee, no multi-turn tool calling inside a request, custom_id to match requests and responses. Use for overnight/weekly jobs, not blocking pre-merge checks. Resubmit only failures (by custom_id), chunk oversized docs, refine prompts on a sample before the big run, compute submission cadence from the SLA. |
 | 4.6 Multi-instance and multi-pass review | Self-review in the same session is weak (it keeps its own reasoning). Use an independent instance to review. Split big reviews into per-file passes plus a cross-file integration pass. Have findings carry confidence to route human review. |
@@ -287,15 +287,15 @@ Condensed in this guide's own words from the official knowledge and skills lists
 **Q9.** `Scenario 6` Invoices sometimes lack a PO number, and the extractor invents plausible PO numbers to satisfy the schema. Best fix?
 
 - **A.** Add "do not hallucinate" to the prompt.
-- **B.** Make po_number optional/nullable in the tool schema so the model can return null when absent.
+- **B.** Allow po_number to be a string or null. Use null when the invoice has no PO number.
 - **C.** Retry until a PO appears.
 - **D.** Switch to batch processing.
 
 <details><summary><b>Show answer</b></summary>
 
-**Answer: B.** Required fields push models to fabricate; nullable fields allow honest absence. Retries cannot recover missing information.
+**Answer: B.** A required `po_number` key can still take `null` if the schema allows it. Tell the model to return `null` when the number is absent. Retries cannot recover missing information.
 
-[![Ask Claude to explain](https://img.shields.io/badge/Ask_Claude_to_explain-d97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20studying%20for%20the%20Claude%20Certified%20Architect%20-%20Foundations%20%28CCAR-F%29%20exam.%20Practice%20question%3A%20Invoices%20sometimes%20lack%20a%20PO%20number%2C%20and%20the%20extractor%20invents%20plausible%20PO%20numbers%20to%20satisfy%20the%20schema.%20Best%20fix%3F%20Options%3A%20A%29%20Add%20%22do%20not%20hallucinate%22%20to%20the%20prompt.%20B%29%20Make%20po_number%20optional%2Fnullable%20in%20the%20tool%20schema%20so%20the%20model%20can%20return%20null%20when%20absent.%20C%29%20Retry%20until%20a%20PO%20appears.%20D%29%20Switch%20to%20batch%20processing.%20The%20answer%20key%20says%20B.%20Explain%20step%20by%20step%20why%20that%20is%20the%20best%20answer%20and%20why%20each%20other%20option%20is%20wrong%2C%20in%20simple%20words.%20Then%20give%20me%20one%20similar%20question%20to%20try.)
+[![Ask Claude to explain](https://img.shields.io/badge/Ask_Claude_to_explain-d97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20studying%20for%20the%20Claude%20Certified%20Architect%20-%20Foundations%20%28CCAR-F%29%20exam.%20Practice%20question%3A%20Invoices%20sometimes%20lack%20a%20PO%20number%2C%20and%20the%20extractor%20invents%20plausible%20PO%20numbers%20to%20satisfy%20the%20schema.%20Best%20fix%3F%20Options%3A%20A%29%20Add%20%22do%20not%20hallucinate%22%20to%20the%20prompt.%20B%29%20Allow%20po_number%20to%20be%20a%20string%20or%20null.%20Use%20null%20when%20the%20invoice%20has%20no%20PO%20number.%20C%29%20Retry%20until%20a%20PO%20appears.%20D%29%20Switch%20to%20batch%20processing.%20The%20answer%20key%20says%20B.%20Explain%20step%20by%20step%20why%20that%20is%20the%20best%20answer%20and%20why%20each%20other%20option%20is%20wrong%2C%20in%20simple%20words.%20Then%20give%20me%20one%20similar%20question%20to%20try.)
 
 </details>
 
@@ -631,7 +631,7 @@ Condensed in this guide's own words from the official knowledge and skills lists
 
 <details><summary><b>Show answer</b></summary>
 
-**Answer: A.** Optional or nullable fields prevent fabrication when the source lacks the value.
+**Answer: A.** An optional field can be omitted. A nullable field can represent a missing value explicitly. Test this with a copy of the document that has the number removed. Only the copy should yield `null`.
 
 [![Ask Claude to explain](https://img.shields.io/badge/Ask_Claude_to_explain-d97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20studying%20for%20the%20Claude%20Certified%20Architect%20-%20Foundations%20%28CCAR-F%29%20exam.%20Practice%20question%3A%20Some%20invoices%20have%20no%20purchase%20order%20number%2C%20and%20the%20extractor%20invents%20one.%20What%20schema%20change%20helps%3F%20Options%3A%20A%29%20Make%20the%20field%20nullable%20so%20%22not%20present%22%20is%20a%20valid%20answer.%20B%29%20Make%20the%20field%20required.%20C%29%20Remove%20all%20fields.%20D%29%20Add%20a%20longer%20description%20only.%20The%20answer%20key%20says%20A.%20Explain%20step%20by%20step%20why%20that%20is%20the%20best%20answer%20and%20why%20each%20other%20option%20is%20wrong%2C%20in%20simple%20words.%20Then%20give%20me%20one%20similar%20question%20to%20try.)
 
@@ -676,4 +676,4 @@ After passing: Credly badge "Claude Certified Architect - Foundations". People w
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-certifications?style=for-the-badge&logo=github&label=Star&color=d97757)](https://github.com/RitOnchain/awesome-claude-certifications)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Facts checked 2026-12-15 · **Unofficial guide**, not affiliated with or endorsed by Anthropic · Practice questions are original, never real exam items · [Report a mistake](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Facts checked 2026-12-15 · CCAR-F format rechecked [2026-12-27](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) · **Unofficial guide**, not affiliated with or endorsed by Anthropic · Practice questions are original, never real exam items · [Report a mistake](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>

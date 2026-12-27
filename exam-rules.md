@@ -69,11 +69,11 @@ Registered and Certified tier partners pay list price. The 50% figures are simpl
 | CCAO-F (from 7 Dec 2026) | 70 | 60 | 120 min | ~1.7 | Scenario-based multiple choice |
 | CCDV-F (from 7 Dec 2026) | 70 | 60 | 120 min | ~1.7 | Scenario-based multiple choice |
 | CCDV-P | 70 | 60 | 120 min | ~1.7 | Scenario-based multiple choice and multiple response |
-| CCAR-F | 60 | 60 (no unscored items stated) | 120 min | 2.0 | 4 scenarios picked at random from a bank of 6; multiple choice and multiple response |
+| CCAR-F | 60 | Not specified separately | 120 min | 2.0 | Multiple choice based on 4 scenarios picked at random from a bank of 6 |
 | CCAR-P (from 7 Dec 2026) | 70 | 60 | 120 min | ~1.7 | Scenario-based multiple choice |
 | Before 7 Dec 2026 (for reference) | CCAO-F 60, CCDV-F 53, CCAR-P 63 | all | 120 min | 2.0 / 2.3 / 1.9 | Multiple choice and multiple response |
 
-Every item states how many responses to select. The FAQ describes all exams as "scenario-based multiple choice questions only"; the CCAR-F and CCDV-P guides explicitly allow multiple-response items. Read each item's instruction.
+The FAQ and the [December CCAR-F guide](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) describe scenario-based multiple choice. The CCDV-P guide also lists multiple response. Read the instructions for each item.
 
 ## 2.6 Exam day: online (OnVUE) and test centre
 
@@ -132,4 +132,4 @@ Every item states how many responses to select. The FAQ describes all exams as "
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-certifications?style=for-the-badge&logo=github&label=Star&color=d97757)](https://github.com/RitOnchain/awesome-claude-certifications)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Facts checked 2026-12-15 · **Unofficial guide**, not affiliated with or endorsed by Anthropic · Practice questions are original, never real exam items · [Report a mistake](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Facts checked 2026-12-15 · CCAR-F format rechecked [2026-12-27](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) · **Unofficial guide**, not affiliated with or endorsed by Anthropic · Practice questions are original, never real exam items · [Report a mistake](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>

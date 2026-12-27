@@ -72,7 +72,7 @@ Then there are programmes that are not credentials but that people often call "C
 
 | **Delivery** | Pearson (renamed "Pearson Professional Assessments, formerly Pearson VUE" on its Anthropic page). Online with OnVUE or at a Pearson test centre. Moved from ProctorFree to Pearson on 30 June 2026. |
 |---|---|
-| **Item style** | Scenario-based multiple choice; each item tells you how many answers to select. Closed book: no notes, docs, translation tools or AI. |
+| **Item style** | Scenario-based multiple choice. Read the selection instructions for each item. Closed book: no notes, docs, translation tools or AI. |
 | **Time** | 120 minutes for every exam. Budget about 135 minutes of seat time including check-in and the survey. |
 | **Scoring** | Scaled score 100-1,000. Pass = 720 on all five. Criterion-referenced (you are measured against a fixed standard, not other candidates). Score report shows % correct per domain. |
 | **Unscored items** | From 7 Dec 2026, CCAO-F, CCDV-F and CCAR-P have 70 items of which 10 are unscored and unidentified; CCDV-P also has 70 (60 scored). Treat every item as scored. |
@@ -112,6 +112,7 @@ Architect - Foundations vs Architect - Professional: separate certifications wit
 | 17-18 Nov 2026 | New exam guides published (v1.1, effective 7 Dec) for CCAO-F, CCDV-F, CCAR-P; CCAR-F guide v1.1 (Nov 2026, content unchanged); fifth certification Developer - Professional (CCDV-P, guide v1.0) added. |
 | Early Dec 2026 | Old public course site anthropic.skilljar.com closes and forwards to Claude Academy; history and certificates importable when emails match. Partner site unaffected. |
 | 7 Dec 2026 | New blueprints in force for CCAO-F, CCDV-F and CCAR-P: 70 items (60 scored), new domain weights. |
+| Dec 2026 | [CCAR-F guide v1.2](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) updates the item format, knowledge and skills, and in-scope topics. |
 | 31 Dec 2026 | End of the 100% exam discount for Global Premier partners (standard 50% applies after). |
 | Early 2027 | First Claude Frontier Deployed Engineer badges expected. |
 
@@ -129,4 +130,4 @@ Architect - Foundations vs Architect - Professional: separate certifications wit
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-certifications?style=for-the-badge&logo=github&label=Star&color=d97757)](https://github.com/RitOnchain/awesome-claude-certifications)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Facts checked 2026-12-15 · **Unofficial guide**, not affiliated with or endorsed by Anthropic · Practice questions are original, never real exam items · [Report a mistake](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Facts checked 2026-12-15 · CCAR-F format rechecked [2026-12-27](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) · **Unofficial guide**, not affiliated with or endorsed by Anthropic · Practice questions are original, never real exam items · [Report a mistake](https://github.com/RitOnchain/awesome-claude-certifications/issues/new/choose)</sub>
